@@ -1,0 +1,1 @@
+The tagger application communicates with the user's fitbit through the fitbit web api
