@@ -1,5 +1,4 @@
-Welcome to the P4P-group69 wiki!
+Welcome to the game tutorial wiki:
 
-This wiki is a home for:
 * [[The game tutorial|Tutorial]]
 * [[App features|Features]]
