@@ -2,6 +2,7 @@
 * [[Tutorial|Tutorial]]
   * [[Gameplay Overview|Gameplay]]
   * [[Abilities|Abilities]]
+  *[[Challenges|Challenges]]
 * [[App Feature List|Features]]
   * [[Fitbit Integration|Fitbit Integration]]
   * [[Fitness Tracking|Fitness Tracking]]
