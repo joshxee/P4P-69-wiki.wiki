@@ -19,4 +19,7 @@ Your character will unlock a new ability at levels 2, 4, and 6. These abilities 
 Fireball is a ranged ability, which fires a glowing ball of flame in the direction that your character is facing. If the fireball collides with an enemy's flag, it will capture the flag. This ability is affected by both the damage and cooldown reduction ability modifiers.
 
 ### Shield
-This ability requires the player to stand still and channel for 1.5 seconds, before providing a 4-second shield which prevents any flag captures.
+This ability requires the player to stand still and channel for 1.5 seconds, before providing a 4-second shield which prevents any flag captures. This ability is affected by the cooldown reduction powerup.
+
+### AOE
+This stands for area of effect. Each enemy is a small radius around your character will have one flag captured. This ability is not modified by the damage lifestyle powerup but is modified by the cooldown reduction powerup.
