@@ -1,7 +1,7 @@
 * In-app sync with Fitbit web API
-* [[Personalised to user’s Fitbit account|Fitbit-Integration.md]]
+* [[Personalised to user’s Fitbit account|Fitbit Integration]]
 * Leveling system
-* [Different abilities unlockable by leveling|Abilities.md]
+* [Different abilities unlockable by leveling|Abilities]
 * Profile view
 * Ability manager
 * Fitbit metric viewer
