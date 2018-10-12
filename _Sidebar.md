@@ -3,6 +3,7 @@
   * [[Gameplay Overview|Gameplay]]
   * [[Abilities|Abilities]]
   * [[Challenges|Challenges]]
+  * [[Enemies|AI Enemies]]
 * [[App Feature List|Features]]
   * [[Fitbit Integration|Fitbit Integration]]
   * [[Fitness Tracking|Fitness Tracking]]
