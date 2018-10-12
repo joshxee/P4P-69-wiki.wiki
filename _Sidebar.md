@@ -1,5 +1,6 @@
 * [[Home|Home]]
 * [[Tutorial|Tutorial]]
   * [[Gameplay Overview|Gameplay]]
+  * [[Abilities|Abilities]]
 * [[App Feature List|Features]]
   * [[Fitbit Integration|Fitbit Integration]]
